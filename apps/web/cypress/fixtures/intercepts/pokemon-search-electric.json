@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": 25,
+      "name": "pikachu",
+      "displayName": "Pikachu",
+      "imageUrl": "https://img.example/pikachu.png",
+      "types": ["electric"],
+      "heightDecimeters": 4,
+      "weightHectograms": 60,
+      "size": "small"
+    }
+  ],
+  "cursor": 0,
+  "nextCursor": null,
+  "total": 1,
+  "hasMore": false
+}

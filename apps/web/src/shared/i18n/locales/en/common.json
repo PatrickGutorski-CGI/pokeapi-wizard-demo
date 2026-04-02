@@ -1,0 +1,80 @@
+{
+  "layout": {
+    "title": "Pokemon Wizard",
+    "subtitle": "Build filters, choose a Pokemon, and inspect details.",
+    "wizardSteps": "Wizard steps",
+    "step1": "Step 1: Filter & Select",
+    "step2": "Step 2: Details"
+  },
+  "wizard": {
+    "step1": {
+      "hintSelectCriteria": "Select at least one criterion to query Pokemon."
+    },
+    "filterBuilder": {
+      "title": "Step 1: Filter Builder",
+      "description": "Build a filter by Pokemon type and size, then save it for reuse.",
+      "filterName": "Filter Name",
+      "filterNamePlaceholder": "My favorite fire picks",
+      "type": "Type",
+      "typePlaceholder": "Select type",
+      "size": "Size",
+      "sizePlaceholder": "Select size"
+    },
+    "savedFilters": {
+      "title": "Saved Filters",
+      "description": "Reuse or copy an existing filter.",
+      "label": "Saved Filter",
+      "placeholder": "Select a saved filter"
+    },
+    "results": {
+      "title": "Pokemon Results",
+      "description": "Select one Pokemon to continue.",
+      "empty": "No Pokemon found for the current filter."
+    },
+    "selectedPokemon": {
+      "title": "Selected Pokemon",
+      "description": "Current choice from results.",
+      "empty": "No Pokemon selected yet.",
+      "unknown": "Unknown"
+    },
+    "step2": {
+      "title": "Step 2: Pokemon Details",
+      "description": "Review the selected Pokemon details.",
+      "loading": "Loading details...",
+      "abilities": "Abilities",
+      "baseStats": "Base Stats",
+      "heightWeight": "Height: {{height}} dm | Weight: {{weight}} hg"
+    }
+  },
+  "actions": {
+    "back": "Back",
+    "nextStep": "Next Step",
+    "previous": "Previous",
+    "next": "Next",
+    "saveNewFilter": "Save New Filter",
+    "resetCurrentFilter": "Reset Current Filter",
+    "reuseSelected": "Reuse Selected",
+    "copyToNew": "Copy to New"
+  },
+  "errors": {
+    "navigationSelectPokemon": "Select a Pokemon before moving to step 2.",
+    "savedFilterRequired": "Select a saved filter first.",
+    "filterNotFound": "Filter not found.",
+    "invalidCriteria": "Invalid criteria.",
+    "invalidFilter": "Invalid filter.",
+    "criteriaSelectAtLeastOne": "Select at least one filter criterion.",
+    "filterNameMin": "Filter name must be at least 2 characters.",
+    "filterNameMax": "Filter name must be at most 48 characters.",
+    "typesLoadFailed": "Could not load Pokemon types.",
+    "searchFailed": "Could not load Pokemon results.",
+    "detailsLoadFailed": "Could not load Pokemon details."
+  },
+  "sizes": {
+    "small": "small",
+    "medium": "medium",
+    "large": "large",
+    "smallWithRange": "Small (0-7 dm)",
+    "mediumWithRange": "Medium (8-14 dm)",
+    "largeWithRange": "Large (15+ dm)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "pokemon-wizard-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @pokemon-wizard/web",
+    "dev:api": "npm run dev -w @pokemon-wizard/api",
+    "build": "npm run build -ws --if-present",
+    "typecheck": "npm run typecheck -ws --if-present",
+    "typecheck:e2e": "npm run typecheck:e2e -w @pokemon-wizard/web",
+    "test": "npm run test -ws --if-present",
+    "test:e2e": "npm run test:e2e -w @pokemon-wizard/web",
+    "cypress:open": "npm run cypress:open -w @pokemon-wizard/web",
+    "storybook": "npm run storybook -w @pokemon-wizard/web",
+    "chromatic": "npm run chromatic -w @pokemon-wizard/web",
+    "lint": "npm run lint -ws --if-present"
+  }
+}

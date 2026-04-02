@@ -1,0 +1,11 @@
+node_modules
+.DS_Store
+.env
+.env.*
+*.log
+dist
+coverage
+storybook-static
+apps/web/.tanstack
+apps/web/cypress/screenshots
+apps/web/cypress/videos

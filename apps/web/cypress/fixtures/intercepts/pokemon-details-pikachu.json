@@ -1,0 +1,21 @@
+{
+  "id": 25,
+  "name": "pikachu",
+  "displayName": "Pikachu",
+  "imageUrl": "https://img.example/pikachu.png",
+  "types": ["electric"],
+  "size": "small",
+  "heightDecimeters": 4,
+  "weightHectograms": 60,
+  "abilities": ["static", "lightning-rod"],
+  "stats": [
+    {
+      "name": "hp",
+      "value": 35
+    },
+    {
+      "name": "attack",
+      "value": 55
+    }
+  ]
+}
